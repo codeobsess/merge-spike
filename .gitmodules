@@ -1,0 +1,3 @@
+[submodule "docs/sub"]
+	path = docs/sub
+	url = https://github.com/codeobsess/merge-spike.git
